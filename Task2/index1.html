@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Product</title>
+</head>
+<body class="bg-gray-100 flex justify-center items-center h-screen">
+
+    <div class="bg-white p-6 rounded-lg shadow-lg w-80">
+    <h2 class="text-xl font-bold mb-4 text-center">Get Product by ID</h2>
+
+    <input id="productId" type="number" placeholder="Enter Product Id" class="w-full border p-2 rounded mb-3"/>
+
+    <button onclick="fetchPro()"class="w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700 transition">GET</button>
+
+    <div id="result" class="mt-4"></div>
+    
+</div>
+
+<script src="./ById.js"></script>
+</body>
+</html>
